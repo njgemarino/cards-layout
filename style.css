@@ -1,0 +1,22 @@
+.text-center{
+  margin: 50px;
+}
+
+.small {
+  text-align: center;
+}
+
+.row {
+  justify-content: center;
+}
+
+
+.card-img-top {
+  height: 300px;
+}
+
+
+.card {
+  height: 500px;
+
+} 
